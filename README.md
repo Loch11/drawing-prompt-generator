@@ -1,16 +1,41 @@
-# React + Vite
+# What Do I Draw?
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Spin the categories. Get a prompt. Make something.**
 
-Currently, two official plugins are available:
+A drawing prompt generator for illustrators, cartoonists, and anyone staring at a blank page. Roll the dice and get a combination you would never have chosen yourself:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+> **Animal:** axolotl · **Personality:** incredibly smug · **Job:** dragon dentist · **Action:** arguing with a vending machine · **Setting:** in a grocery store at 2am · **Twist:** and there's a dog watching judgmentally
 
-## React Compiler
+25.8 million possible combinations. Some of them are even good.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- **6 categories** — Animal, Personality, Job, Action, Setting, Twist
+- **Toggle categories** on and off to shape the kind of prompt you want
+- **Slot-machine roll** — because anticipation is half the fun
+- **Copy to clipboard** — paste the prompt into your notes, sketchbook app, or group chat
+- **History** — your last 10 rolls, in case you roll past a good one
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Why I made it
+
+I'm a cartoonist and graphic designer learning to code. I wanted a prompt tool with actual jokes in it — most generators give you "a cat in a hat." This one gives you a sock philosopher discovering a conspiracy inside a snow globe.
+
+Built with React + Vite as part of learning to ship small tools instead of just designing them.
+
+## Run it locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Roadmap
+
+- [ ] Themed prompt packs (spooky, sci-fi, swamp)
+- [ ] Save favorites
+- [ ] Daily prompt
+- [ ] Offline single-file edition
+
+---
+
+*Draw something weird.*
